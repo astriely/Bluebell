@@ -1,0 +1,23 @@
+{
+  "antigravity": {
+    "auto_launch": true
+  },
+  "codex": {
+    "launch": ["codex", "app"]
+  },
+  "codex-vscode": {
+    "launch": ["code"]
+  },
+  "claude-code": {
+    "auto_launch": true,
+    "launch": ["explorer.exe", "shell:AppsFolder\\Microsoft.VisualStudioCode"]
+  },
+  "claude-desktop": {
+    "launch": ["explorer.exe", "shell:AppsFolder\\Claude_pzs8sxrjxfjjc!Claude"]
+  },
+  "dsh": {
+    "launch": ["explorer.exe", "shell:AppsFolder\\com.deepseek.dsh"],
+    "auto_launch": true,
+    "process_name": "DeepSeek Harness.exe"
+  }
+}
